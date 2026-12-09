@@ -1,0 +1,30 @@
+{{- /* /llms.txt, following llmstxt.org: an H1, a one-line blockquote summary, a paragraph of
+       context, then H2 sections of links, each with a short description. Overrides the
+       theme's layouts/llms.txt, which lists bare titles. The two paragraphs live in
+       [params.llms] in hugo.toml. */ -}}
+{{- $desc := "" -}}
+# {{ site.Title }}
+{{ with site.Params.llms.summary }}
+> {{ . }}
+{{ end }}
+{{- with site.Params.llms.details }}
+{{ . }}
+{{ end }}
+## Posts
+{{ range (where site.RegularPages "Section" "in" site.Params.mainSections).ByDate.Reverse }}
+{{- if not .Params.searchHidden }}
+{{- $desc = .Params.metaDescription | default .Description | default .Summary | plainify | htmlUnescape }}
+- [{{ .Title }}]({{ .Permalink }}): {{ chomp $desc }} ({{ .Date.Format "2006" }})
+{{- end }}
+{{- end }}
+
+## About
+{{ range where site.RegularPages "Type" "about" }}
+{{- $desc = .Params.metaDescription | default .Description | default .Summary | plainify | htmlUnescape }}
+- [{{ .Title }} {{ site.Params.author }}]({{ .Permalink }}): {{ chomp $desc }}
+{{- end }}
+
+## Optional
+
+- [Archives]({{ "archives/" | absURL }}): every post by year
+- [RSS feed]({{ "index.xml" | absURL }}): new posts as they are published

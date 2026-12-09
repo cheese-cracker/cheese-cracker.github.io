@@ -10,6 +10,7 @@ cover:
   image: "/plots/money/money_printer_go_brr.jpg"
   alt: "Reward Systems - Money and More"
   relative: false
+metaDescription: "Money as an incentive scheme for society: what money is, why the US dollar dominates, universal basic income, and what future reward systems could look like."
 ---
 
 

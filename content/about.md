@@ -5,12 +5,13 @@ giscus: false
 ShowToc: false
 hidemeta: true
 asciinema: true
+summary: "Chinmay H (cheese-cracker) is a founding engineer with a maths and electronics background. Projects include tray, WebGPLAN, a logistic-growth Game of Life and EMRLite."
 ---
 
 <div align="center">
-<img height="250" src="/img/ChinmayPhotoNew.jpg" alt="My Photo"> </img>
+<img height="250" src="/img/ChinmayPhotoNew.jpg" alt="Chinmay H"> </img>
 
-:wave: Hi, I am Chinmay Hebbar!
+:wave: Hi, I am Chinmay H!
 
 <!-- Social Icons -->
 | <a href="https://www.linkedin.com/in/chinmay-hebbar/" class="btn btn-sm btn-primary"> LinkedIn </a>

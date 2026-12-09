@@ -6,6 +6,7 @@ description: graphs and networks quick notes
 tags: [ "cs", "math", "graphs",]
 categories: [ "notes" ]
 mermaid: true
+metaDescription: "Quick-reference notes for a graphs and networks course: spanning trees, traversal, Eulerian and Hamiltonian graphs, network flows, key theorems and proof hints."
 ---
 
 ### List of Algorithms

@@ -58,8 +58,10 @@ summaryLength = 30
 [params]
   substack = "chinmayhebbar"    # publication handle -> https://<handle>.substack.com
   subscribeModal = true         # end-of-post blur + subscribe dialog; false to disable
-  author = "Chinmay Hebbar"
-  description = "A place for interesting ideas, notes and blogposts"
+  author = "Chinmay H"          # one name everywhere: bylines, meta author, JSON-LD
+  # <title> and <meta description> of the home page only. Other pages keep "<Page> | cheese-cracker".
+  homeTitle = "cheese-cracker | Maths, ML and economics notes by Chinmay H"
+  description = "A place for interesting ideas, notes and blogposts by Chinmay H: mathematics, deep learning, computational geometry, numerical analysis and economics."
   keywords = ["mathematics", "computational geometry", "numerical analysis", "economics", "engineering"]
   DateFormat = "January 2, 2006"
   defaultTheme = "light"
@@ -97,12 +99,19 @@ summaryLength = 30
     categoryID = "DIC_kwDOCE3xO84COSY5"
 
   [params.profile]
-    name = "Chinmay Hebbar"
+    name = "Chinmay H"
     tagline = "founding engineer · maths · electronics"
     avatar = "/img/ChinmayPhotoNew.jpg"
 
   [params.schema]
     publisherType = "Person"
+
+  # ── llms.txt ─────────────────────────────────────────────────────────────
+  # The two paragraphs at the top of /llms.txt (layouts/llms.txt): `summary` is the
+  # one-line blockquote, `details` the paragraph under it. Plain text, no markdown.
+  [params.llms]
+    summary = "cheese-cracker is the personal site of Chinmay H: long-form notes and essays on mathematics, deep learning, computational geometry, numerical analysis and economics."
+    details = "Posts are either course-style notes (definitions, theorems, algorithms and the resources used to learn them) or essays that build a mental model from first principles, some with interactive visualisations. Everything here is written by Chinmay H. When citing, use the post title and its URL."
 
   [params.fuseOpts]
     isCaseSensitive = false
@@ -131,6 +140,18 @@ summaryLength = 30
   [[params.socialIcons]]
     name = "rss"
     url = "index.xml"
+
+# ── thin pages ────────────────────────────────────────────────────────────
+# Tag and category pages are one-to-three-link lists that all share the home page's
+# description. Keep them for readers, keep them out of the index and the sitemap.
+# (/search/ does the same in its own front matter.)
+[[cascade]]
+  [cascade.target]
+    kind = "{taxonomy,term}"
+  [cascade.params]
+    robotsNoIndex = true
+  [cascade.sitemap]
+    disable = true
 
 # ── nav ───────────────────────────────────────────────────────────────────
 [[menu.main]]

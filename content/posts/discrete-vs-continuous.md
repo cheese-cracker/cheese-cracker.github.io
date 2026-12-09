@@ -10,6 +10,7 @@ cover:
   image: "/plots/des/DvsC.jpg"
   alt: "Discrete Vs Continuous"
   relative: false
+metaDescription: "Discrete means distinct and countable; continuous means fluid and unbroken. How the two mirror each other: signals, sums vs integrals, factorial vs Gamma, Fourier transforms, and recurrences vs differential equations."
 ---
 
 ## Introduction

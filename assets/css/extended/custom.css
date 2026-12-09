@@ -287,3 +287,16 @@ body > footer.footer { display: none; }
 #post-end { height: 1px; }   /* zero-area elements are unreliable for IntersectionObserver */
 /* delete this one rule to drop the blur and keep the plain modal */
 body.modal-open > *:not(dialog) { filter: blur(3px); }
+
+/* Present for screen readers and crawlers, absent from the layout. Used for the home
+   page's <h1> (content/_index.md), which the list template otherwise has no slot for. */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0; border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+/* ...and the wrapper the list template puts around it takes no space either. */
+.post-content:has(> .visually-hidden:only-child) { margin: 0; padding: 0; border: 0; }
