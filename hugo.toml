@@ -110,8 +110,8 @@ summaryLength = 30
   # The two paragraphs at the top of /llms.txt (layouts/llms.txt): `summary` is the
   # one-line blockquote, `details` the paragraph under it. Plain text, no markdown.
   [params.llms]
-    summary = "cheese-cracker is the personal site of Chinmay H: long-form notes and essays on mathematics, deep learning, computational geometry, numerical analysis and economics."
-    details = "Posts are either course-style notes (definitions, theorems, algorithms and the resources used to learn them) or essays that build a mental model from first principles, some with interactive visualisations. Everything here is written by Chinmay H. When citing, use the post title and its URL."
+    summary = "Notes and essays on mathematics, deep learning and economics, with a growing focus on equipment finance: how physical assets are valued, financed and monitored."
+    details = "The essays build mental models from first principles, from discrete versus continuous systems to how a residual network learns, and several come with interactive visualisations. The newer writing applies the same approach to hard assets: what a machine is worth, how that value changes with use, and what a lender needs to check before lending against it."
 
   [params.fuseOpts]
     isCaseSensitive = false
