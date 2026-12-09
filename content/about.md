@@ -5,7 +5,7 @@ giscus: false
 ShowToc: false
 hidemeta: true
 asciinema: true
-summary: "Chinmay H (cheese-cracker) is a founding engineer with a maths and electronics background. Projects include tray, WebGPLAN, a logistic-growth Game of Life and EMRLite."
+summary: "Chinmay H (cheese-cracker) is a founding engineer at Different AI with a maths and electronics background. Projects include tray, WebGPLAN, a logistic-growth Game of Life and EMRLite."
 ---
 
 <div align="center">
@@ -28,7 +28,7 @@ summary: "Chinmay H (cheese-cracker) is a founding engineer with a maths and ele
 #### About Me
 
 
-Hi, I'm a ~~Maths and Electonics student at BITS Pilani~~ Founding Engineer building the next-gen 'vibe' marketing platform. 
+Hi, I'm a ~~Maths and Electonics student at BITS Pilani~~ Founding Engineer at [Different AI](https://www.different.ai/). 
 
 
 In the past, I have worked on interesting personal and professional projects.
