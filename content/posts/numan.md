@@ -5,6 +5,7 @@ tags: [ "math", "numericalmethods",]
 categories: [ "notes" ]
 date: 2020-01-20
 description: Table of Contents Sheet / Course Map for Numerical Analysis
+metaDescription: "A course map for numerical analysis: iterative root-finding, matrix methods, interpolation, numerical integration, and methods for initial and boundary value problems."
 ---
 
 

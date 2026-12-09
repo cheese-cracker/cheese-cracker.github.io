@@ -1,0 +1,22 @@
+{{- /* The site's author as a schema.org Person, shared by the home page, the about
+       page and every post so that all three describe the same entity (same @id).
+       name comes from params.author, the photo from params.profile.avatar and the
+       profile links from params.socialIcons (absolute URLs only). */ -}}
+{{- $sameAs := slice -}}
+{{- range site.Params.socialIcons -}}
+  {{- $u := trim .url " " -}}
+  {{- if or (hasPrefix $u "https://") (hasPrefix $u "http://") -}}
+    {{- $sameAs = $sameAs | append $u -}}
+  {{- end -}}
+{{- end -}}
+{{- $person := dict
+    "@type" "Person"
+    "@id" (printf "%s#person" site.Home.Permalink)
+    "name" (site.Params.author | default site.Title)
+    "alternateName" site.Title
+    "url" ("about/" | absURL)
+    "sameAs" $sameAs -}}
+{{- with site.Params.profile.avatar -}}
+  {{- $person = merge $person (dict "image" (. | absURL)) -}}
+{{- end -}}
+{{- return $person -}}

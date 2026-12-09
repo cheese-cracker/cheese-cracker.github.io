@@ -11,6 +11,7 @@ cover:
   alt: "Points lifted onto a paraboloid: the lower convex hull projects to the Delaunay triangulation"
   caption: "Lift the points to z = x² + y²: the lower faces of their 3D convex hull project down to the Delaunay triangulation — after DesignMentor (MTU)"
   relative: false
+metaDescription: "A 10-week self-study path through computational geometry, with notes and resources: point location and trapezoid maps, Voronoi diagrams, Delaunay triangulations, 3D convex hulls and motion planning."
 ---
 
 ## Key Resources
