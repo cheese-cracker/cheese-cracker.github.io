@@ -14,11 +14,11 @@ description: "Notes on mathematical modelling: stability of solutions via Jacobi
 - Matrix of Variation/Jacobian of dx/dt (and dy/dt)
 - Stability of solution
   - Local Stability (Matrix of Variation) Eigenvalues
-    - Positive Definate : Unstable
-    - Negative Definate : Local AS
+    - Positive Definite : Unstable
+    - Negative Definite : Local AS
     - Imaginary Eigenvalues: Spiral
   - Global Stability (Appropriate Lyaponov Function)
-    - Test stability by Lyapunov Funcn or any other (V) has derivative negative definate
+    - Test stability by Lyapunov Funcn or any other (V) has derivative negative definite
 
 $$V(x) = x - x^* - x^* ln(\frac{x}{x^*}) \frac{k_1}{2}(T- T^*)^2 + \frac{k_2}{2}(U-U^*)^2$$
 
@@ -29,7 +29,7 @@ $$\frac{dV}{dt} = \frac{\dot{x}}{x}( x - x^*) + other$$
 - Linearization of Solution
 - Logistic regression Model
   $$ \frac{dx}{dt} = rx(1 - \frac{x}{k})$$
-- Persistance / Permanance of Solution
+- Persistence / Permanence of Solution
 - Picard-Landlof Theorem - Existence of Solution
 - Sylvester's Criteria - b^2 - 4ac conditions
 - Hamiltonian
@@ -76,7 +76,7 @@ $$\frac{dV}{dt} = \frac{\dot{x}}{x}( x - x^*) + other$$
 
 - Boundedness
 - Positivity and Solution Space $\Omega$
-- Persistance of Solution (Show Lower Bound)
+- Persistence of Solution (Show Lower Bound)
 - Periodicity or not (Dulac Bendixson Criteria)
 - Equilibrium Points
 - Local Stability Analysis
@@ -84,7 +84,7 @@ $$\frac{dV}{dt} = \frac{\dot{x}}{x}( x - x^*) + other$$
   - Use generalized matrix of variation and plug in values
 - Global Stability Analysis
   - Choose Lyapanov Function and terms based on Logistic Growth or not
-  - Differentiate and show Negative Definate
+  - Differentiate and show Negative Definite
   - Use Sylvester's Criteria and compare terms using Routh-Hurwitz Criteria
   - Routh Array to show stability
 
@@ -102,7 +102,7 @@ $$\frac{dV}{dt} = \frac{\dot{x}}{x}( x - x^*) + other$$
 <div class="mermaid">
 graph TD
 A[Formulate the Rate Diffn Equations] --> AB
-AB[ Find Omega. Check if bounded with limsup and show positive also. Check Persistance/Periodicity] --> B
+AB[ Find Omega. Check if bounded with limsup and show positive also. Check Persistence/Periodicity] --> B
 B[Find equilibrium points where rate = 0] --> C
 C[Local Stability. Get matrix of variation/Jacobian at these points] --> D
 C --> E[Get Char Eqn with Eigenvalue]
@@ -110,7 +110,7 @@ E --> F[Use Routh Hurwitz to get roots' sign]
 F --> G[From sign of eigenvalues determine stability of Local Solution]
 D[Get Eigenvalues of the matrix of variation] --> G
 G --> H
-H[Global Stability. Use Lyapunov function variants Derivative] --> I[Check if negative definate by adding/subtracting]
+H[Global Stability. Use Lyapunov function variants Derivative] --> I[Check if negative definite by adding/subtracting]
 </div>
 
 #### Harvesting Model Sample Flow
